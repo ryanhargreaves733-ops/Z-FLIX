@@ -12,15 +12,15 @@
     "sha256": "c78140ab136d7d4c1959764106555465174ac1f8109c2195bd45bfd2ee55dbae"
   },
   "firestick": {
-    "version": "2.20",
-    "code": 24,
-    "file": "Zflix-TV-2.20.apk",
-    "sha256": "7c8155f840d39c85a7570ee4a545666096be74c389b036a811de866509833faa"
+    "version": "2.21",
+    "code": 25,
+    "file": "Zflix-TV-2.21.apk",
+    "sha256": "2452c16c4c86568c908a81c9bb80717c2bf781d9c7ec040a0c145fe4330e0808"
   },
   "phone": {
-    "version": "2.20",
-    "code": 24,
-    "file": "Zflix-Phone-2.20.apk",
-    "sha256": "1fc9bb51ab606e3aa6e362fad467622b7df9b4feedf591f9f1a7e15f3e43b24c"
+    "version": "2.21",
+    "code": 25,
+    "file": "Zflix-Phone-2.21.apk",
+    "sha256": "88f301db167b6d8b479d4c778b7e0c7221f462baf6bebca3dfa6c01cffbc27b7"
   }
 }
