@@ -12,9 +12,9 @@
     "sha256": "2a39c364babb52363c2b12d7fc39a99731e8702f324535cb9b33643f417d6d14"
   },
   "phone": {
-    "version": "3.10",
-    "code": 40,
-    "file": "Gflix-Phone-3.10.apk",
-    "sha256": "05ec36b6bd9239d23cf509efe02978c4799e0ba0db087a97c53d8161ea8383e6"
+    "version": "3.11",
+    "code": 41,
+    "file": "Gflix-Phone-3.11.apk",
+    "sha256": "9f7167006d702affc19ab33a9d15fa0aefba206778ce656abc34970acfabd8b6"
   }
 }
