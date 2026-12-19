@@ -1,20 +1,20 @@
 {
   "laptop": {
-    "code": 23,
-    "version": "2.20",
-    "file": "Gflix-laptop-x86_64-2.20",
-    "sha256": "f757d3b01ff2a8754fd8e8258ee0cf405cbe504d7e1e65ac28f0a8b54a02f6e8"
+    "code": 24,
+    "version": "2.21",
+    "file": "Gflix-laptop-x86_64-2.21",
+    "sha256": "46704c2fc77d1d52c58122cee29c1e47c53dddcfd0ea0a42aca861f17661800f"
   },
   "firestick": {
-    "version": "2.25",
-    "code": 29,
-    "file": "Gflix-TV-2.25.apk",
-    "sha256": "2a39c364babb52363c2b12d7fc39a99731e8702f324535cb9b33643f417d6d14"
+    "version": "2.26",
+    "code": 30,
+    "file": "Gflix-TV-2.26.apk",
+    "sha256": "d555a2968cf9c1cf00b2cfcff5ac2fbda7b2a7e693d23f605e0863b6f4cfe2b0"
   },
   "phone": {
-    "version": "3.12",
-    "code": 42,
-    "file": "Gflix-Phone-3.12.apk",
-    "sha256": "ffdb74625e451da0349b497c74529b8ca5f3bd27102e2fcdf7331e3477383919"
+    "version": "3.13",
+    "code": 43,
+    "file": "Gflix-Phone-3.13.apk",
+    "sha256": "e87e66ac38bccac8d978fefa43fbad29ac52c164a7c0d9db08a56e4d155e5bca"
   }
 }
