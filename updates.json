@@ -1,15 +1,9 @@
 {
-  "pi": {
-    "code": 19,
-    "version": "2.16",
-    "file": "Zflix-pi-arm64-2.16",
-    "sha256": "7db88cf8ecda786948098de1eaa2e3fa07e0b9a31390be000813a4e2910c2a6b"
-  },
   "laptop": {
-    "code": 19,
-    "version": "2.16",
-    "file": "Zflix-laptop-x86_64-2.16",
-    "sha256": "c78140ab136d7d4c1959764106555465174ac1f8109c2195bd45bfd2ee55dbae"
+    "code": 22,
+    "version": "2.19",
+    "file": "Gflix-laptop-x86_64-2.19",
+    "sha256": "0a6d1283a68a2ef72207f6224bfaa524c3c00061aed68b3cf1a64131b38b382f"
   },
   "firestick": {
     "version": "2.25",
