@@ -1,9 +1,9 @@
 {
   "laptop": {
-    "code": 22,
-    "version": "2.19",
-    "file": "Gflix-laptop-x86_64-2.19",
-    "sha256": "0a6d1283a68a2ef72207f6224bfaa524c3c00061aed68b3cf1a64131b38b382f"
+    "code": 23,
+    "version": "2.20",
+    "file": "Gflix-laptop-x86_64-2.20",
+    "sha256": "f757d3b01ff2a8754fd8e8258ee0cf405cbe504d7e1e65ac28f0a8b54a02f6e8"
   },
   "firestick": {
     "version": "2.25",
